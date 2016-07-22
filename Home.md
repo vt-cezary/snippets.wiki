@@ -1,1 +1,1 @@
-Welcome to the snippets wiki!
+[Serialize DateTime without Time with JSON.NET](https://github.com/vt-cezary/snippets/wiki/Serialize-DateTime-without-Time-with-JSON.NET)
