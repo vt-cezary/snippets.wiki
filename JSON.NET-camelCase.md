@@ -2,6 +2,7 @@
     { 
         ContractResolver = new CamelCasePropertyNamesContractResolver() 
     };
+
     var json = JsonConvert.SerializeObject(obj, jsonSettings);
 
 
