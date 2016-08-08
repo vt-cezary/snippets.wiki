@@ -1,1 +1,1 @@
-    var s = String.Concat(Enumerable.Repeat("#", 10));
+    var s = string.Concat(Enumerable.Repeat("#", 10));
